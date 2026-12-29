@@ -4,11 +4,11 @@ The app needs no account, no database and no paid service. Each person's work is
 
 ## Hosting on GitHub Pages
 
-The app is served from the `main` branch of the GitHub repository `draw-anything`. To turn it on, once:
+The app is served from the `main` branch of the GitHub repository `Draw-anything`. To turn it on, once:
 
 1. Open the repository on GitHub, then **Settings -> Pages**.
 2. Under **Branch** choose `main` and `/ (root)`, and press **Save**.
-3. After a minute or two the app is at `https://sireykun.github.io/draw-anything/`.
+3. After a minute or two the app is at `https://sireykun.github.io/Draw-anything/`.
 
 To put up a newer version, commit the changes and push them to `main`. Do not rename the repository: browsers keep work per address, so people would find the app empty.
 
